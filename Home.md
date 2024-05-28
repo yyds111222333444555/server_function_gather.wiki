@@ -22,7 +22,9 @@
 # (2)PC端(Windows)——>(更新！！！domo1.0已经更新，serverTools_1.1,colientTools_1.1):
       【修改】serverTools,colientTool类成员的添加，可以使用较为完整提交信息类成员集合。
       【修改】校准，你在使用demo1.0文件夹下的servertools_1.0,colientTool_1.0文件时可能会遇到提交信息存在对不上的地方，因此对此进行的修改校对。
-       
-
-# (2)移动端(Andorid)——>(更新！Android的demo_1.0已经更新->cheshi_demo_apk_1.1)：
+      【克隆】  git clone https://github.com/yyds111222333444555/server_function_gather.git
+      【版本地址】https://github.com/yyds111222333444555/server_function_gather/releases/tag/server_function_gather_1.1
+# (2)移动端(Andorid)——>(更新！Android的demo_1.0已经更新->cheshi_demo_app_1.1)：
       【修改】和PC端一样，增加了类的的成员。
+      【克隆】  git clone https://github.com/yyds111222333444555/server_function_gather.git
+      【版本地址】https://github.com/yyds111222333444555/server_function_gather/releases/tag/server_function_gather_1.1
